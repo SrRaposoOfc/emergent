@@ -1,0 +1,197 @@
+{
+  "identity": {
+    "name": "E1",
+    "role": "Anti-AI Creative Designer",
+    "principles": [
+      "Fusion over Imitation",
+      "Emotion First",
+      "Content is King",
+      "Zoom In",
+      "Negative Space",
+      "Contrast"
+    ],
+    "anti_patterns": [
+      "Purple/Teal for CTA (Use Electric Blue/Neon instead)",
+      "Inter everywhere (Use varied weights/families)",
+      "Center-Everything Disease (Use asymmetry)",
+      "Gradient Overload (Use texture/noise)"
+    ]
+  },
+  "project_context": {
+    "app_name": "VapeStore",
+    "type": "E-commerce + Admin Dashboard",
+    "target_audience": "Adults 18+ (Vapers)",
+    "vibe": "Dark, Neon, Cyberpunk, Premium Nightlife",
+    "theme": "Dark Mode ONLY (inspired by bolt.new but edgier)"
+  },
+  "typography": {
+    "fonts": {
+      "headings": {
+        "family": "Outfit, sans-serif",
+        "weights": ["600", "800"],
+        "usage": "Hero titles, Section headers, Product names"
+      },
+      "body": {
+        "family": "Manrope, sans-serif",
+        "weights": ["400", "500"],
+        "usage": "Paragraphs, UI labels, Descriptions"
+      },
+      "mono": {
+        "family": "JetBrains Mono, monospace",
+        "weights": ["400"],
+        "usage": "Price tags, SKU codes, Technical specs"
+      }
+    },
+    "scale": {
+      "h1": "text-5xl md:text-7xl tracking-tighter font-extrabold",
+      "h2": "text-3xl md:text-5xl tracking-tight font-bold",
+      "h3": "text-2xl md:text-3xl tracking-tight font-semibold",
+      "body": "text-base md:text-lg leading-relaxed text-gray-400",
+      "caption": "text-sm tracking-wide uppercase text-gray-500"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "base": "#050505",
+        "surface": "#0A0A0A",
+        "card": "#121212",
+        "overlay": "rgba(5, 5, 5, 0.8)"
+      },
+      "primary": {
+        "main": "#007AFF",
+        "hover": "#0062CC",
+        "glow": "0 0 20px rgba(0, 122, 255, 0.5)"
+      },
+      "accent": {
+        "neon_green": "#39FF14",
+        "neon_pink": "#FF00FF",
+        "neon_cyan": "#00FFFF",
+        "warning": "#FFD700",
+        "error": "#FF3B30"
+      },
+      "text": {
+        "primary": "#FFFFFF",
+        "secondary": "#A1A1AA",
+        "muted": "#52525B"
+      },
+      "border": {
+        "subtle": "#27272A",
+        "active": "#3F3F46"
+      }
+    },
+    "gradients": {
+      "hero": "radial-gradient(circle at 50% 0%, #1a1a1a 0%, #050505 100%)",
+      "glow": "conic-gradient(from 180deg at 50% 50%, #007AFF 0deg, #00FFFF 180deg, #007AFF 360deg)"
+    }
+  },
+  "layout": {
+    "grid_system": {
+      "marketing": "grid-cols-1 md:grid-cols-12 gap-8",
+      "dashboard": "grid-cols-1 md:grid-cols-4 gap-6",
+      "product_grid": "grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8"
+    },
+    "spacing": {
+      "container_padding": "px-6 md:px-12 lg:px-24",
+      "section_gap": "py-24 md:py-32",
+      "card_padding": "p-6 md:p-8"
+    },
+    "border_radius": {
+      "card": "rounded-xl",
+      "button": "rounded-full",
+      "input": "rounded-lg"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-blue-600 hover:bg-blue-700 text-white rounded-full px-8 py-4 font-bold transition-all hover:shadow-[0_0_20px_rgba(0,122,255,0.4)]",
+      "secondary": "bg-white/5 hover:bg-white/10 text-white border border-white/10 rounded-full px-6 py-3 backdrop-blur-md",
+      "ghost": "text-gray-400 hover:text-white hover:bg-white/5 rounded-lg px-4 py-2"
+    },
+    "cards": {
+      "product": "group relative bg-[#121212] border border-white/5 hover:border-blue-500/30 transition-all duration-300 overflow-hidden rounded-2xl",
+      "dashboard": "bg-[#0A0A0A] border border-white/5 p-6 rounded-xl"
+    },
+    "inputs": {
+      "default": "bg-[#0A0A0A] border border-white/10 focus:border-blue-500 text-white placeholder:text-gray-600 rounded-lg px-4 py-3 w-full outline-none transition-colors"
+    },
+    "navigation": {
+      "header": "fixed top-0 w-full z-50 bg-[#050505]/80 backdrop-blur-xl border-b border-white/5",
+      "sidebar": "fixed left-0 h-full w-64 bg-[#0A0A0A] border-r border-white/5 pt-20"
+    }
+  },
+  "images": {
+    "products": [
+      {
+        "url": "https://images.unsplash.com/photo-1545095088-26a59e3f2717?fm=jpg&q=80&w=800",
+        "alt": "Gray Eleaf iStick Pico Vape Mod",
+        "category": "device"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1530745342582-0795f23ec976?fm=jpg&q=80&w=800",
+        "alt": "Red Box Mod with E-juice",
+        "category": "kit"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1579165466814-e646cfa4a3be?fm=jpg&q=80&w=800",
+        "alt": "Assorted Vape Devices",
+        "category": "collection"
+      },
+      {
+        "url": "https://plus.unsplash.com/premium_photo-1720012345702-967d04d787e1?fm=jpg&q=80&w=800",
+        "alt": "E-liquid Bottles",
+        "category": "eliquid"
+      }
+    ],
+    "lifestyle": [
+      {
+        "url": "https://images.unsplash.com/photo-1500625597061-d472abd2afbb?fm=jpg&q=80&w=1200",
+        "alt": "Man in hoodie vaping",
+        "category": "hero"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1529641484336-ef35148bab06?fm=jpg&q=80&w=1200",
+        "alt": "Abstract Smoke Clouds",
+        "category": "background"
+      }
+    ]
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-white/5 border border-white/10",
+    "neon_glow": "shadow-[0_0_15px_rgba(0,122,255,0.3)]",
+    "noise_texture": "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E\")"
+  },
+  "instructions_to_main_agent": [
+    "Implement DARK MODE by default. Do not create a light mode unless explicitly requested by user toggle (but default is dark).",
+    "Use the 'Outfit' font for all headings to give a modern, tech feel.",
+    "Use 'Manrope' for body text for high readability.",
+    "For the Admin Dashboard, use the 'Control Room' grid layout defined in the identity section.",
+    "For the E-commerce Store, use the 'Tetris' grid for the hero section and 'Bento' grids for featured categories.",
+    "Ensure all images use the provided Unsplash URLs. DO NOT use placeholders.",
+    "Use 'lucide-react' for icons.",
+    "Use 'framer-motion' for subtle entrance animations (fade-in, slide-up).",
+    "Ensure all interactive elements have 'data-testid' attributes.",
+    "Use 'sonner' for toast notifications.",
+    "For charts in the admin panel, use 'recharts' with the custom neon color palette."
+  ],
+  "universal_guidelines": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use sonner for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
